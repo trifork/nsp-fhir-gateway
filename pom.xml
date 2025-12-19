@@ -28,7 +28,7 @@
     <properties>
         <java.version>11</java.version>
         <cxf.version>3.5.0</cxf.version>
-        <log4j.version>2.16.0</log4j.version>
+        <log4j.version>2.25.3</log4j.version>
     </properties>
 
     <dependencies>
